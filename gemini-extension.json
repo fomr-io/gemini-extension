@@ -1,0 +1,11 @@
+{
+  "name": "fomr",
+  "version": "1.0.0",
+  "description": "Create, publish and manage Fomr forms and their submissions from Gemini CLI.",
+  "mcpServers": {
+    "fomr": {
+      "httpUrl": "https://platform.fomr.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
