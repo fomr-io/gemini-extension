@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "fomr",
+  "displayName": "Fomr",
+  "version": "1.0.0",
+  "description": "Build, test and publish online forms from a description, then read and summarise their responses and automate follow-ups in Fomr.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a client intake form with a procurement question only for companies over 50 people",
+    "Test my newest form with a sample submission, then publish it",
+    "Summarise the responses to my Customer Feedback form"
+  ],
+  "author": {
+    "name": "Fomr",
+    "url": "https://fomr.io"
+  },
+  "homepage": "https://fomr.io/help/api/mcp",
+  "repository": "https://github.com/fomr-io/gemini-extension",
+  "license": "Proprietary",
+  "keywords": [
+    "forms",
+    "surveys",
+    "form-builder",
+    "submissions",
+    "workflows"
+  ]
+}
